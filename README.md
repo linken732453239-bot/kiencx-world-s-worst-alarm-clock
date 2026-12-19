@@ -9,4 +9,5 @@
 python main.py
 ```
 
-[![makefun-badge](https://img.shields.io/badge/make.fun-submission-orange)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+![make.fun/badge](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)
+[![make.fun](https://img.shields.io/badge/make.fun-submitted-orange)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
